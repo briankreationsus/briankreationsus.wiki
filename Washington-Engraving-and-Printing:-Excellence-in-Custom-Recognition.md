@@ -11,7 +11,7 @@ Short sentence: recognition deserves precision and style.
 
 Engraving and printing are more than just decorative additions—they are powerful tools for recognition, branding, and personal expression. With professional Washington engraving and printing, clients can ensure that each product reflects quality, thoughtfulness, and attention to detail.
 
-Benefits of professional services include:
+**Benefits of professional services include:**
 
 •	**Durability**: High-quality engraving ensures that names, dates, and messages last for years without fading.
 •	**Precision**: Advanced techniques produce crisp, accurate lettering and designs.
