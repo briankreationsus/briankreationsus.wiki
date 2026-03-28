@@ -22,7 +22,7 @@ Short sentence: quality craftsmanship makes every detail count.
 
 Whether recognizing employees, students, or sports champions, professional engraving enhances the value and significance of awards and gifts.
 
-Services Offered by Washington Engraving and Printing
+**Services Offered by Washington Engraving and Printing**
 
 As a leading provider of Washington engraving and printing, the company offers a comprehensive range of services to meet diverse client needs. These services include:
 
