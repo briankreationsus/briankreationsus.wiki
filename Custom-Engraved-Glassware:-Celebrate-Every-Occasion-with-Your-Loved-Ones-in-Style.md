@@ -1,4 +1,4 @@
-_**Custom engraved glassware holds great importance in today’s world. You can celebrate different occasions with this type of item as it offers beauty, functionality, personalization, and emotional value on a platter. It can help you to strengthen bond with your loved ones.**_
+_**"Custom engraved glassware holds great importance in today’s world. You can celebrate different occasions with this type of item as it offers beauty, functionality, personalization, and emotional value on a platter. It can help you to strengthen bond with your loved ones."**_
 
 ![alt](https://public-files.gumroad.com/5oile64lgj7w1d5xb1n79z9chq2y)
 
